@@ -1,0 +1,5 @@
+confluent-kafka[avro]==2.3.0
+faust-streaming==0.11.0
+aiokafka==0.10.0
+tornado==6.4
+requests==2.31.0
